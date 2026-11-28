@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B3D63">
+  <meta name="description" content="Multiservicios J&M: Servicio Técnico Profesional en Refrigeración & A/A. Instalación, mantenimiento preventivo y profundo, diagnóstico, carga de gas y venta de equipos.">
+  <title>Multiservicios J&amp;M | Servicio Técnico Profesional en Refrigeración &amp; A/A</title>
+
+  <!-- Favicón y Vista Previa Open Graph -->
+  <link rel="icon" type="image/png" href="logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Multiservicios J&amp;M | Servicio Técnico Profesional en Refrigeración &amp; A/A">
+  <meta property="og:description" content="Instalación, mantenimiento profundo, revisión, carga de gas y venta de aires acondicionados en Panamá. Atención directa y cotización clara por WhatsApp.">
+  <meta property="og:image" content="foto1.jpg">
+
+  <!-- Tipografías originales del diseño -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS y AOS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#F7FAFE',
+              card: '#DCEBFA',
+              navy: '#0B3D63',
+              royal: '#155F8D',
+              cyan: '#06B6D4',
+              blue: '#3B82F6',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    @keyframes marquee { 0% { transform: translateX(0%); } 100% { transform: translateX(-50%); } }
+    .animate-marquee { display:flex; width:max-content; animation:marquee 28s linear infinite; }
+    .animate-marquee:hover { animation-play-state:paused; }
+    @keyframes floatSlow { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-8px); } }
+    .animate-float { animation:floatSlow 4s ease-in-out infinite; }
+    @keyframes pulseGlow { 0%,100% { box-shadow:0 0 0 0 rgba(34,197,94,.55); } 70% { box-shadow:0 0 0 15px rgba(34,197,94,0); } }
+    .whatsapp-pulse { animation:pulseGlow 2s infinite; }
+    .glass { background:rgba(219,234,254,.88); border-color:rgba(147,197,253,.65); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); }
+    .section-anchor { scroll-margin-top:110px; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-700 font-sans antialiased overflow-x-hidden selection:bg-[#155F8D] selection:text-white">
+
+  <!-- Luces ambientales -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+    <div class="absolute -top-40 -left-40 w-96 h-96 bg-[#0B3D63]/15 rounded-full blur-[120px]"></div>
+    <div class="absolute top-1/3 -right-40 w-[500px] h-[500px] bg-blue-300/20 rounded-full blur-[140px]"></div>
+    <div class="absolute bottom-0 left-1/4 w-96 h-96 bg-teal-300/15 rounded-full blur-[120px]"></div>
+  </div>
+
+  <!-- HEADER EQUILIBRADO CON LOGO Y NOMBRE PROTAGÓNICOS -->
+  <header class="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-slate-50/90 border-b border-blue-200/80 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-24 flex items-center justify-between gap-3">
+      <a href="#inicio" class="flex items-center gap-3.5 sm:gap-4 min-w-0 group" aria-label="Multiservicios J&M, inicio">
+        <img src="logo.png" alt="Logo Multiservicios J&M" class="w-16 h-16 sm:w-20 sm:h-20 object-contain rounded-2xl shadow-md border-2 border-[#155F8D]/30 bg-[#0B2239] p-0.5 shrink-0 transition-transform duration-300 group-hover:scale-105">
+        <span class="min-w-0">
+          <span class="block font-heading font-black text-xl sm:text-3xl tracking-tight text-[#0B3D63] leading-none">Multiservicios <span class="text-[#155F8D]">J&amp;M</span></span>
+          <span class="block text-[10px] sm:text-xs font-bold uppercase tracking-wider text-[#0B5F91] mt-1 truncate">Servicio Técnico Profesional en Refrigeración &amp; A/A</span>
+        </span>
+      </a>
+      <a href="https://wa.me/50762512035?text=Hola%2C%20me%20comunico%20por%20la%20p%C3%A1gina%20de%20Multiservicios%20J%26M.%20Quisiera%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm px-3.5 sm:px-5 py-2.5 sm:py-3 rounded-full transition-all duration-300 shadow-lg shadow-emerald-500/25 hover:scale-105 whitespace-nowrap shrink-0">
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="relative pt-36 pb-20 lg:pt-44 lg:pb-28 z-10">
+      <div class="absolute inset-0 z-0">
+        <img src="foto1.jpg"
+             alt="Técnico de Multiservicios J&M realizando mantenimiento preventivo" class="w-full h-full object-cover opacity-20" fetchpriority="high">
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-50/95 via-slate-50/85 to-slate-50"></div>
+      </div>
+
+      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Frase distintiva con colores inspirados en el banner institucional (azul marino profundo, acero y blanco) -->
+          <div data-aos="fade-down" class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-gradient-to-r from-[#0B3D63] via-[#12527A] to-[#0B3D63] border border-[#62A8CF]/40 text-white text-xs sm:text-sm font-heading font-bold tracking-wide shadow-md shadow-[#0B3D63]/20">
+            <span class="w-2.5 h-2.5 rounded-full bg-cyan-300 animate-ping shrink-0"></span>
+            <span>Servicio Técnico Profesional en Refrigeración &amp; A/A</span>
+          </div>
+
+          <!-- Identidad de marca destacada en Hero -->
+          <div data-aos="fade-up" data-aos-delay="50">
+            <p class="font-heading font-black text-2xl sm:text-3xl text-[#0B3D63] tracking-tight mb-2">
+              Multiservicios <span class="text-[#155F8D]">J&amp;M</span>
+            </p>
+            <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-6xl text-slate-800 leading-[1.1] tracking-tight">
+              ¿Tu aire necesita atención?
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#0B3D63] via-[#155F8D] to-[#0891B2]">Estoy para ayudarte.</span>
+            </h1>
+          </div>
+
+          <p data-aos="fade-up" data-aos-delay="150" class="text-slate-600 text-base sm:text-lg max-w-xl leading-relaxed">
+            Ofrezco instalación básica, mantenimiento preventivo y profundo, desinstalación, revisión, carga de gas y venta de aires acondicionados nuevos y usados. Atiendo personalmente cada solicitud en hogares, oficinas, comercios y galeras.
+          </p>
+
+          <!-- Punto de contacto WhatsApp #1 (Portada Principal) -->
+          <div data-aos="fade-up" data-aos-delay="250" class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="https://wa.me/50762512035?text=Hola%2C%20Multiservicios%20J%26M.%20Quisiera%20coordinar%20un%20servicio%20para%20mi%20aire%20acondicionado." target="_blank" rel="noopener noreferrer"
+               class="whatsapp-pulse inline-flex items-center justify-center gap-3 bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 font-heading font-bold text-base sm:text-lg px-8 py-4 rounded-2xl transition-all duration-300 hover:-translate-y-1 shadow-lg shadow-emerald-500/20">
+              <span>Solicitar servicio por WhatsApp</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+            </a>
+            <a href="#servicios" class="inline-flex items-center justify-center px-6 py-4 rounded-2xl bg-blue-100/80 hover:bg-blue-100 backdrop-blur-md border border-blue-200/80 text-[#0B3D63] font-semibold text-base transition-all">Ver precios y servicios</a>
+          </div>
+
+          <div data-aos="fade-up" data-aos-delay="350" class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-600 font-medium">
+            <span class="flex items-center gap-2"><span class="text-[#0B3D63] font-bold">✓</span> Atención directa y puntual</span>
+            <span class="flex items-center gap-2"><span class="text-[#0B3D63] font-bold">✓</span> Limpieza y cuidado de tu propiedad</span>
+            <span class="flex items-center gap-2"><span class="text-[#0B3D63] font-bold">✓</span> Precio informado antes de trabajar</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 relative" data-aos="zoom-in" data-aos-delay="200">
+          <div class="relative rounded-3xl overflow-hidden border-2 border-blue-200/80 shadow-2xl shadow-[#0B3D63]/15">
+            <img src="foto1.jpg"
+                 alt="Técnico de Multiservicios J&M realizando mantenimiento limpio y profesional" class="w-full h-[380px] sm:h-[440px] object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0B3D63]/60 via-transparent to-transparent"></div>
+          </div>
+          <div class="animate-float absolute -bottom-6 -left-2 sm:-left-8 glass border border-blue-200/80 p-4 rounded-2xl shadow-xl max-w-[250px]">
+            <div class="flex items-center gap-3">
+              <img src="logo.png" alt="Logo J&M" class="w-11 h-11 rounded-xl object-contain bg-[#0B2239] p-0.5 shrink-0">
+              <div>
+                <p class="text-[#0B3D63] font-heading font-extrabold text-sm">Multiservicios J&amp;M</p>
+                <p class="text-slate-600 text-xs">Atendido personalmente</p>
+              </div>
+            </div>
+          </div>
+          <div class="animate-float absolute top-5 -right-1 sm:-right-5 bg-[#0B3D63] text-white border border-blue-300/30 px-4 py-3 rounded-2xl shadow-xl text-sm" style="animation-delay:1.5s">
+            <span class="text-cyan-300 font-bold">Cotización previa</span><br><span class="text-slate-200 text-xs">Según el equipo y el trabajo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CINTA -->
+    <div class="relative z-10 overflow-hidden border-y border-blue-200/80 bg-[#0B3D63] py-4">
+      <div class="animate-marquee gap-8 text-sm sm:text-base font-semibold text-white">
+        <span>❄️ Instalaciones básicas y comerciales</span><span class="text-cyan-300">✦</span><span>🧼 Mantenimiento preventivo profundo</span><span class="text-cyan-300">✦</span><span>🔧 Revisiones y diagnóstico</span><span class="text-cyan-300">✦</span><span>♻️ Desinstalaciones</span><span class="text-cyan-300">✦</span><span>💨 Carga de gas refrigerante</span><span class="text-cyan-300">✦</span><span>❄️ Aires nuevos y usados</span><span class="text-cyan-300">✦</span>
+        <span>❄️ Instalaciones básicas y comerciales</span><span class="text-cyan-300">✦</span><span>🧼 Mantenimiento preventivo profundo</span><span class="text-cyan-300">✦</span><span>🔧 Revisiones y diagnóstico</span><span class="text-cyan-300">✦</span><span>♻️ Desinstalaciones</span><span class="text-cyan-300">✦</span><span>💨 Carga de gas refrigerante</span><span class="text-cyan-300">✦</span><span>❄️ Aires nuevos y usados</span><span class="text-cyan-300">✦</span>
+      </div>
+    </div>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section-anchor relative z-10 py-20 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12" data-aos="fade-up">
+          <p class="text-[#155F8D] font-bold tracking-widest uppercase text-xs mb-3">Servicios y precios de referencia</p>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-800">Soluciones para tu aire acondicionado</h2>
+          <p class="text-slate-500 mt-4">Los precios indicados son precios iniciales. El costo final depende del equipo, sus condiciones y el alcance del trabajo, y se confirma contigo antes de realizar trabajos adicionales.</p>
+        </div>
+
+        <!-- Cuadrícula de servicios con botones individuales de WhatsApp (Punto de contacto #2) -->
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="glass border border-blue-200/80 rounded-3xl p-6 hover:border-[#155F8D]/60 transition-all flex flex-col justify-between" data-aos="fade-up">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-[#0B3D63] text-white flex items-center justify-center text-2xl mb-5 shadow-sm">🛠️</div>
+              <h3 class="font-heading font-bold text-xl text-slate-800 mb-2">Instalación básica</h3>
+              <p class="text-[#0B3D63] font-extrabold text-2xl mb-3">Desde $70</p>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">Instalación básica de aire acondicionado. El precio inicial no incluye tubería, cableado o materiales adicionales, base, protector eléctrico ni otros accesorios. Cualquier elemento adicional se cotiza por separado y requiere tu aprobación.</p>
+            </div>
+            <a href="https://wa.me/50762512035?text=Hola%2C%20Multiservicios%20J%26M.%20Me%20interesa%20cotizar%20una%20Instalaci%C3%B3n%20b%C3%A1sica%20de%20aire%20acondicionado." target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-[#0B3D63] hover:bg-[#155F8D] text-white font-semibold text-sm transition-colors">
+              <span>Cotizar instalación</span>
+              <span>→</span>
+            </a>
+          </article>
+
+          <article class="glass border border-blue-200/80 rounded-3xl p-6 hover:border-[#155F8D]/60 transition-all flex flex-col justify-between" data-aos="fade-up" data-aos-delay="75">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-[#0B3D63] text-white flex items-center justify-center text-2xl mb-5 shadow-sm">🧼</div>
+              <h3 class="font-heading font-bold text-xl text-slate-800 mb-2">Mantenimiento</h3>
+              <p class="text-[#0B3D63] font-extrabold text-2xl mb-3">Desde $25</p>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">Servicio de mantenimiento profundo y preventivo para conservar el rendimiento del equipo y cuidar tu espacio. El alcance y el precio se confirman según el tipo, capacidad, estado y acceso al aire acondicionado.</p>
+            </div>
+            <a href="https://wa.me/50762512035?text=Hola%2C%20Multiservicios%20J%26M.%20Quisiera%20agendar%20un%20Mantenimiento%20para%20mi%20aire%20acondicionado." target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-[#0B3D63] hover:bg-[#155F8D] text-white font-semibold text-sm transition-colors">
+              <span>Agendar mantenimiento</span>
+              <span>→</span>
+            </a>
+          </article>
+
+          <article class="glass border border-blue-200/80 rounded-3xl p-6 hover:border-[#155F8D]/60 transition-all flex flex-col justify-between" data-aos="fade-up" data-aos-delay="150">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-[#0B3D63] text-white flex items-center justify-center text-2xl mb-5 shadow-sm">🔍</div>
+              <h3 class="font-heading font-bold text-xl text-slate-800 mb-2">Visita técnica o diagnóstico</h3>
+              <p class="text-[#0B3D63] font-extrabold text-2xl mb-3">$25</p>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">Visita para revisar el equipo e identificar la posible causa de la falla. Reparaciones, repuestos, materiales y trabajos posteriores no están incluidos en el costo de la visita; se cotizan aparte.</p>
+            </div>
+            <a href="https://wa.me/50762512035?text=Hola%2C%20Multiservicios%20J%26M.%20Necesito%20solicitar%20una%20Visita%20t%C3%A9cnica%20o%20diagn%C3%B3stico." target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-[#0B3D63] hover:bg-[#155F8D] text-white font-semibold text-sm transition-colors">
+              <span>Solicitar diagnóstico</span>
+              <span>→</span>
+            </a>
+          </article>
+
+          <article class="glass border border-blue-200/80 rounded-3xl p-6 hover:border-[#155F8D]/60 transition-all flex flex-col justify-between" data-aos="fade-up">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-[#0B3D63] text-white flex items-center justify-center text-2xl mb-5 shadow-sm">♻️</div>
+              <h3 class="font-heading font-bold text-xl text-slate-800 mb-2">Desinstalación</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">Retiro cuidadoso de equipos de aire acondicionado. El precio se determina según el tipo de equipo, ubicación, altura, acceso y condiciones de la instalación existente.</p>
+            </div>
+            <a href="https://wa.me/50762512035?text=Hola%2C%20Multiservicios%20J%26M.%20Quisiera%20cotizar%20una%20Desinstalaci%C3%B3n%20de%20equipo." target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-[#0B3D63] hover:bg-[#155F8D] text-white font-semibold text-sm transition-colors">
+              <span>Cotizar desinstalación</span>
+              <span>→</span>
+            </a>
+          </article>
+
+          <article class="glass border border-blue-200/80 rounded-3xl p-6 hover:border-[#155F8D]/60 transition-all flex flex-col justify-between" data-aos="fade-up" data-aos-delay="75">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-[#0B3D63] text-white flex items-center justify-center text-2xl mb-5 shadow-sm">💨</div>
+              <h3 class="font-heading font-bold text-xl text-slate-800 mb-2">Revisión y carga de gas</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">Revisión de presiones del sistema y evaluación de la necesidad de refrigerante. El tipo de gas, la cantidad, la detección o reparación de fugas y cualquier material se cotizan según el diagnóstico.</p>
+            </div>
+            <a href="https://wa.me/50762512035?text=Hola%2C%20Multiservicios%20J%26M.%20Necesito%20Revisi%C3%B3n%20y%20carga%20de%20gas%20para%20mi%20equipo." target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-[#0B3D63] hover:bg-[#155F8D] text-white font-semibold text-sm transition-colors">
+              <span>Consultar carga de gas</span>
+              <span>→</span>
+            </a>
+          </article>
+
+          <article class="glass border border-blue-200/80 rounded-3xl p-6 hover:border-[#155F8D]/60 transition-all flex flex-col justify-between" data-aos="fade-up" data-aos-delay="150">
+            <div>
+              <div class="w-12 h-12 rounded-2xl bg-[#0B3D63] text-white flex items-center justify-center text-2xl mb-5 shadow-sm">❄️</div>
+              <h3 class="font-heading font-bold text-xl text-slate-800 mb-2">Venta de aires acondicionados</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6">Aires acondicionados nuevos y usados, sujetos a disponibilidad. Antes de la compra se informa el modelo, condición (nuevo o usado), precio y las condiciones de garantía aplicables.</p>
+            </div>
+            <a href="https://wa.me/50762512035?text=Hola%2C%20Multiservicios%20J%26M.%20Quisiera%20consultar%20disponibilidad%20en%20Venta%20de%20aires%20acondicionados." target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-[#0B3D63] hover:bg-[#155F8D] text-white font-semibold text-sm transition-colors">
+              <span>Consultar equipos</span>
+              <span>→</span>
+            </a>
+          </article>
+        </div>
+
+        <!-- BLOQUE DESTACADO DE MANTENIMIENTO PREVENTIVO Y PROFUNDO -->
+        <div class="mt-12 glass border border-blue-200/90 rounded-3xl p-6 sm:p-10 shadow-lg" data-aos="fade-up">
+          <div class="space-y-4 max-w-3xl">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-[#0B3D63] text-white text-xs font-bold uppercase tracking-wider">Mantenimiento Preventivo y Profundo</span>
+            <h3 class="font-heading font-extrabold text-2xl sm:text-3xl text-slate-800">Limpieza técnica profunda cuidando cada detalle de tu propiedad</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Realizamos lavado a presión controlada del serpentín evaporador, turbina y bandeja de drenaje utilizando bolsas protectoras y cobertores plásticos para evitar salpicaduras en paredes, pisos, mobiliario o mercancía.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-700 font-medium pt-1">
+              <li class="flex items-center gap-2.5"><span class="text-[#155F8D] font-bold">✓</span> Protección total del área de trabajo con plásticos y cobertores</li>
+              <li class="flex items-center gap-2.5"><span class="text-[#155F8D] font-bold">✓</span> Eliminación de polvo, moho y obstrucciones en turbina y serpentín</li>
+              <li class="flex items-center gap-2.5"><span class="text-[#155F8D] font-bold">✓</span> Entrega limpia del equipo y del espacio residencial o comercial</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-8 rounded-2xl border border-[#155F8D]/30 bg-[#0B3D63]/[0.06] p-5 sm:p-6">
+          <p class="text-[#0B3D63] font-bold mb-1">Importante sobre los precios</p>
+          <p class="text-slate-600 text-sm leading-relaxed">“Desde” indica un precio inicial, no un precio fijo para todos los equipos o instalaciones. Antes de comenzar, te explicaré el trabajo, los materiales o repuestos necesarios y el costo correspondiente. No realizaré trabajos adicionales sin tu autorización.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO DE TRABAJOS REALIZADOS (foto2.jpeg hasta foto15.jpeg) -->
+    <section id="trabajos" class="section-anchor relative z-10 py-20 bg-white/70 border-y border-blue-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-3xl mx-auto mb-12" data-aos="fade-up">
+          <p class="text-[#155F8D] font-bold tracking-widest uppercase text-xs mb-3">Evidencia real en campo</p>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-800">Trabajos realizados con orden, limpieza y precisión</h2>
+          <p class="text-slate-500 mt-4">Desde residencias y penthouses hasta oficinas, comercios, bodegas y galeras de difícil acceso. Cada servicio se entrega funcionando y dejando el área impecable.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- foto2.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up">
+            <img src="foto2.jpeg" alt="Equipos nuevos listos para instalación profesional" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Instalación de Equipos Nuevos</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Suministro e instalación de unidades Inverter</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Preparación ordenada con herramienta especializada y equipo nuevo sellado antes del montaje en edificios y residencias.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto3.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="50">
+            <img src="foto3.jpeg" alt="Limpieza profunda de serpentín evaporador con protección" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Limpieza Profunda y Preventiva</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Lavado de serpentín con protección total</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Aislamiento con plástico protector alrededor de la unidad interna para limpiar a fondo sin manchar paredes ni pisos.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto4.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="100">
+            <img src="foto4.jpeg" alt="Desinfección de turbina y bandeja de aire acondicionado" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Higienización Interna</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Desinfección de turbina y ducto de flujo</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Aplicación de espuma limpiadora para remover suciedad acumulada, mejorar el flujo de aire frío y eliminar malos olores.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto5.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up">
+            <img src="foto5.jpeg" alt="Instalación prolija en oficina y depósito comercial" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Comercios y Oficinas</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Canalización estética en áreas de trabajo</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Montaje limpio con canaleta PVC para drenaje y tuberías en oficinas y áreas de almacenamiento comercial.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto6.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="50">
+            <img src="foto6.jpeg" alt="Trabajos en altura en bodegas y galeras industriales" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Bodegas y Galeras</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Servicio técnico en altura y difícil acceso</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Atención segura de condensadores y múltiples unidades en mezzanines, fachadas altas y parques logísticos.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto7.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="100">
+            <img src="foto7.jpeg" alt="Mantenimiento de equipos comerciales y centrales" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Compañías y Locales</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Mantenimiento en cuartos de máquinas</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Limpieza y revisión de unidades condensadoras comerciales y sistemas de precisión para continuidad operativa.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto8.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up">
+            <img src="foto8.jpeg" alt="Vacío y medición con manómetros en balcón de apartamento" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Procedimiento Técnico Certificado</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Vacío con bomba y control de manómetros</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Evacuación de humedad y verificación exacta de presiones en espacios reducidos de balcones residenciales.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto9.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="50">
+            <img src="foto9.jpeg" alt="Instalación de tubería aislada en penthouse y torres altas" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Penthouses y Torres Altas</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Tendido de líneas en altura y exteriores</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Experiencia en edificios de gran altura y penthouses con aislamiento térmico reforzado y acabados seguros.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto10.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="100">
+            <img src="foto10.jpeg" alt="Batería de condensadores instalados en pared de galera" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Proyectos Múltiples</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Montaje alineado de condensadores en muro</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Soportes nivelados y distribución ordenada para múltiples equipos en fachadas de empresas y depósitos.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto11.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up">
+            <img src="foto11.jpeg" alt="Mantenimiento de evaporador industrial en cuarto frío o bodega" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Refrigeración Comercial y Bodegas</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Servicio a evaporadores de gran capacidad</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Protección del piso y área de almacenamiento durante el mantenimiento preventivo en áreas operativas.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto12.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="50">
+            <img src="foto12.jpeg" alt="Lavado preventivo con bolsa recolectora en oficina" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Cuidado de la Propiedad</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Lavado a presión con bolsa recolectora</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Sistema de recolección de agua sucia que garantiza cero regueros en oficinas, cielorrasos y paredes delicadas.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto13.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all" data-aos="fade-up" data-aos-delay="100">
+            <img src="foto13.jpeg" alt="Acabado impecable de unidad split instalada en residencia" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Entrega Impecable</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Acabado limpio y nivelado en interiores</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Instalación sin tuberías visibles ni marcas en la pared, entregando tanto el equipo como la habitación listos para usar.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto14.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all sm:col-span-1 lg:col-start-1" data-aos="fade-up">
+            <img src="foto14.jpeg" alt="Revisión de presión de gas refrigerante en condensador Inverter" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Diagnóstico y Refrigerante</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Medición de gas en sistemas Inverter</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Verificación técnica de presiones y sellado térmico en unidades exteriores para asegurar máximo ahorro eléctrico.</p>
+            </figcaption>
+          </figure>
+
+          <!-- foto15.jpeg -->
+          <figure class="glass border border-blue-200/80 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-all sm:col-span-1 lg:col-span-2" data-aos="fade-up" data-aos-delay="75">
+            <img src="foto15.jpeg" alt="Instalación exterior limpia con aislamiento y sellado en pared" class="w-full h-60 object-cover" loading="lazy">
+            <figcaption class="p-5">
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-[#155F8D] mb-1">Instalación Exterior Profesional</span>
+              <h3 class="font-heading font-bold text-slate-800 text-base">Montaje sobre ménsulas, sellado hermético y aislamiento completo</h3>
+              <p class="text-slate-600 text-xs mt-1 leading-relaxed">Fijación segura de condensadora Inverter, pase de pared sellado contra filtraciones y tubería debidamente aislada para mayor durabilidad.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section class="relative z-10 py-20 bg-blue-50 border-b border-blue-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <p class="text-[#155F8D] font-bold tracking-widest uppercase text-xs mb-3">Atención personalizada</p>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-800 mb-5">Hablas directamente conmigo</h2>
+          <p class="text-slate-600 leading-relaxed mb-7">Soy quien recibe tu solicitud, coordina la visita y realiza la atención del servicio. Para orientarte mejor, puedes enviarme por WhatsApp el tipo de equipo, una descripción de la falla y tu ubicación aproximada.</p>
+          <div class="space-y-5">
+            <div class="flex gap-4"><span class="text-[#0B3D63] font-heading font-extrabold text-xl">01</span><div><h3 class="text-slate-800 font-bold">Cuéntame qué necesitas</h3><p class="text-slate-600 text-sm">Indica si buscas instalación, mantenimiento, revisión, desinstalación o un equipo.</p></div></div>
+            <div class="flex gap-4"><span class="text-[#0B3D63] font-heading font-extrabold text-xl">02</span><div><h3 class="text-slate-800 font-bold">Revisamos los detalles</h3><p class="text-slate-600 text-sm">Te solicitaré la información necesaria para orientarte y confirmar si hace falta una visita técnica.</p></div></div>
+            <div class="flex gap-4"><span class="text-[#0B3D63] font-heading font-extrabold text-xl">03</span><div><h3 class="text-slate-800 font-bold">Confirmamos el precio y el alcance</h3><p class="text-slate-600 text-sm">Antes de iniciar, conocerás el trabajo propuesto y su costo.</p></div></div>
+          </div>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="https://wa.me/50762512035?text=Hola%2C%20quiero%20consultar%20por%20un%20servicio%20de%20aire%20acondicionado." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition shadow-md shadow-emerald-500/20">Escribirme por WhatsApp →</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Ciudad+de+Panam%C3%A1%2C+Panam%C3%A1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:bg-blue-100/70 text-[#0B3D63] border border-blue-200 font-semibold px-5 py-3.5 rounded-xl transition">
+              <span>📍 Ver cobertura en Google Maps</span>
+            </a>
+          </div>
+        </div>
+        <div class="relative" data-aos="fade-left">
+          <div class="rounded-3xl overflow-hidden border border-blue-200/80 shadow-2xl">
+            <img src="foto1.jpg" alt="Técnico de Multiservicios J&M trabajando con herramientas profesionales" class="w-full h-[360px] sm:h-[440px] object-cover" loading="lazy">
+          </div>
+          <div class="absolute -bottom-5 left-4 right-4 sm:left-8 sm:right-8 glass border border-blue-200/80 p-5 rounded-2xl shadow-lg">
+            <p class="font-heading font-bold text-[#0B3D63]">Información clara antes de empezar</p>
+            <p class="text-slate-600 text-sm mt-1">Cada servicio se coordina según disponibilidad, ubicación en Panamá y características del equipo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="preguntas" class="section-anchor relative z-10 py-20 sm:py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-10" data-aos="fade-up">
+          <p class="text-[#155F8D] font-bold tracking-widest uppercase text-xs mb-3">Resolvemos tus dudas</p>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-slate-800">Preguntas frecuentes</h2>
+        </div>
+        <div class="space-y-3">
+          <div class="faq-item glass border border-blue-200/80 rounded-2xl overflow-hidden">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-left"><span class="text-slate-800 font-semibold">¿Qué incluye la instalación básica de $70?</span><span class="faq-icon text-[#0B3D63] font-bold text-2xl">+</span></button>
+            <div class="faq-content hidden px-5 pb-5 text-slate-600 text-sm leading-relaxed">El precio desde $70 corresponde a una instalación básica. No incluye tubería, cableado o materiales adicionales, base, protector eléctrico ni accesorios. Las condiciones del sitio y cualquier requerimiento adicional se revisan y cotizan por separado antes de realizar el trabajo.</div>
+          </div>
+          <div class="faq-item glass border border-blue-200/80 rounded-2xl overflow-hidden">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-left"><span class="text-slate-800 font-semibold">¿Cuánto cuesta la visita técnica?</span><span class="faq-icon text-[#0B3D63] font-bold text-2xl">+</span></button>
+            <div class="faq-content hidden px-5 pb-5 text-slate-600 text-sm leading-relaxed">La visita técnica o de diagnóstico tiene un costo de $25. Ese importe corresponde a la visita y evaluación; no incluye reparación, repuestos, materiales ni trabajos adicionales, que se cotizan aparte.</div>
+          </div>
+          <div class="faq-item glass border border-blue-200/80 rounded-2xl overflow-hidden">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-left"><span class="text-slate-800 font-semibold">¿El mantenimiento cuesta siempre $25?</span><span class="faq-icon text-[#0B3D63] font-bold text-2xl">+</span></button>
+            <div class="faq-content hidden px-5 pb-5 text-slate-600 text-sm leading-relaxed">El mantenimiento se ofrece desde $25. El precio final depende del tipo y capacidad del equipo, su condición, acceso y alcance del trabajo. Te confirmaré el precio antes de comenzar.</div>
+          </div>
+          <div class="faq-item glass border border-blue-200/80 rounded-2xl overflow-hidden">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-left"><span class="text-slate-800 font-semibold">¿También haces desinstalaciones y cargas de gas?</span><span class="faq-icon text-[#0B3D63] font-bold text-2xl">+</span></button>
+            <div class="faq-content hidden px-5 pb-5 text-slate-600 text-sm leading-relaxed">Sí. También realizo desinstalaciones, revisiones y carga de gas. Primero se revisan las condiciones del equipo y se informa el costo correspondiente.</div>
+          </div>
+          <div class="faq-item glass border border-blue-200/80 rounded-2xl overflow-hidden">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-left"><span class="text-slate-800 font-semibold">¿Vendes aires acondicionados nuevos y usados?</span><span class="faq-icon text-[#0B3D63] font-bold text-2xl">+</span></button>
+            <div class="faq-content hidden px-5 pb-5 text-slate-600 text-sm leading-relaxed">Sí, la venta está sujeta a disponibilidad. Antes de concretar la compra te informaré si el equipo es nuevo o usado, sus características, precio y las condiciones de garantía aplicables.</div>
+          </div>
+          <div class="faq-item glass border border-blue-200/80 rounded-2xl overflow-hidden">
+            <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 p-5 text-left"><span class="text-slate-800 font-semibold">¿Cómo confirmo el precio de mi servicio?</span><span class="faq-icon text-[#0B3D63] font-bold text-2xl">+</span></button>
+            <div class="faq-content hidden px-5 pb-5 text-slate-600 text-sm leading-relaxed">Escríbeme por WhatsApp con los detalles del equipo y el servicio que necesitas. Si hace falta una inspección, coordinaremos la visita. El trabajo adicional se realiza únicamente después de informarte el precio y recibir tu aprobación.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO / HORARIO / UBICACIÓN Y CTA -->
+    <section id="contacto" class="section-anchor relative z-10 py-16 sm:py-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="relative overflow-hidden rounded-[2rem] border border-[#155F8D]/40 bg-gradient-to-br from-[#0B3D63] via-[#155F8D] to-[#082F4D] p-8 sm:p-12 text-center shadow-2xl">
+          <div class="absolute -top-20 -right-20 w-64 h-64 bg-cyan-400/15 blur-3xl rounded-full"></div>
+          <div class="relative">
+            <div class="inline-flex items-center justify-center mb-5">
+              <img src="logo.png" alt="Logo Multiservicios J&M" class="w-20 h-20 object-contain rounded-2xl border-2 border-white/25 bg-[#0B2239] p-1 shadow-lg">
+            </div>
+            <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white">¿Necesitas servicio para tu aire acondicionado?</h2>
+            <p class="text-slate-200 mt-4 max-w-2xl mx-auto">Escríbeme directamente. Cuéntame qué necesita tu equipo y coordinamos los detalles, disponibilidad y precio.</p>
+            <div class="mt-6 flex flex-wrap justify-center gap-4 text-xs sm:text-sm text-cyan-100 font-medium">
+              <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15">🕒 Lunes a Sábado: 8:00 a.m. – 6:00 p.m.</span>
+              <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15">📍 Ciudad de Panamá y áreas aledañas</span>
+            </div>
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+              <a href="https://wa.me/50762512035?text=Hola%2C%20Multiservicios%20J%26M.%20Quisiera%20cotizar%20un%20servicio." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-heading font-bold px-8 py-4 rounded-2xl transition-all hover:-translate-y-1 shadow-lg">
+                <span>Hablar por WhatsApp (+507 6251-2035)</span>
+                <span>→</span>
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Ciudad+de+Panam%C3%A1%2C+Panam%C3%A1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 text-white border border-white/25 font-semibold px-6 py-4 rounded-2xl transition-all">
+                <span>📍 Abrir ubicación en Google Maps</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER CON BLINDAJE LEGAL EN VENTANA EMERGENTE (MODAL) -->
+  <footer class="relative z-10 border-t border-blue-200/80 bg-slate-100 pt-10 pb-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+        <div class="flex items-center gap-4">
+          <img src="logo.png" alt="Logo Multiservicios J&M" class="w-16 h-16 object-contain rounded-2xl shadow-sm border border-blue-200/80 bg-[#0B2239] p-0.5">
+          <div>
+            <p class="font-heading font-extrabold text-[#0B3D63] text-xl">Multiservicios J&amp;M</p>
+            <p class="text-slate-600 text-sm font-medium">Servicio Técnico Profesional en Refrigeración &amp; A/A</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-600 font-medium">
+          <a href="#servicios" class="hover:text-[#0B3D63]">Servicios</a>
+          <a href="#trabajos" class="hover:text-[#0B3D63]">Trabajos</a>
+          <a href="#preguntas" class="hover:text-[#0B3D63]">Preguntas frecuentes</a>
+          <button type="button" data-modal-target="modal-privacidad" class="hover:text-[#0B3D63] underline decoration-blue-300 underline-offset-4 cursor-pointer">Política de Privacidad</button>
+          <button type="button" data-modal-target="modal-legal" class="hover:text-[#0B3D63] underline decoration-blue-300 underline-offset-4 cursor-pointer">Aviso Legal</button>
+        </div>
+      </div>
+      <div class="border-t border-blue-200/80 mt-8 pt-6 flex flex-col sm:flex-row justify-between gap-3 text-xs text-slate-500">
+        <p>© 2026 Multiservicios J&amp;M. Todos los derechos reservados. Información e imágenes proporcionadas por el comercio.</p>
+        <p>La disponibilidad y el precio final se confirman antes de cada servicio.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: POLÍTICA DE PRIVACIDAD (LEY 81 PANAMÁ) -->
+  <div id="modal-privacidad" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="titulo-privacidad">
+    <div class="bg-white border border-blue-200 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
+      <div class="flex items-center justify-between gap-4 border-b border-slate-100 pb-4 mb-4">
+        <h3 id="titulo-privacidad" class="font-heading font-extrabold text-xl text-[#0B3D63]">Política de Privacidad</h3>
+        <button type="button" data-modal-close class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold flex items-center justify-center cursor-pointer" aria-label="Cerrar ventana">✕</button>
+      </div>
+      <div class="space-y-3 text-sm text-slate-600 leading-relaxed">
+        <p>En cumplimiento de la <strong>Ley 81 de 2019 sobre Protección de Datos Personales</strong> de la República de Panamá, Multiservicios J&amp;M informa que este sitio web no utiliza formularios de captura ni almacena bases de datos personales de sus visitantes.</p>
+        <p>Todo contacto se realiza de forma voluntaria y directa por iniciativa del usuario a través de <strong>WhatsApp (+507 6251-2035)</strong>. Los datos que compartas en dicha conversación (nombre, teléfono, ubicación o detalles del equipo) se emplean únicamente para cotizar, coordinar y ejecutar el servicio técnico solicitado.</p>
+        <p>No vendemos ni cedemos información personal a terceros. Puedes solicitar la actualización o eliminación de tus datos de contacto escribiendo directamente al número indicado.</p>
+      </div>
+      <div class="mt-6 text-right">
+        <button type="button" data-modal-close class="px-5 py-2.5 rounded-xl bg-[#0B3D63] hover:bg-[#155F8D] text-white font-semibold text-sm cursor-pointer">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: AVISO LEGAL Y CONDICIONES (PANAMÁ) -->
+  <div id="modal-legal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="titulo-legal">
+    <div class="bg-white border border-blue-200 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative">
+      <div class="flex items-center justify-between gap-4 border-b border-slate-100 pb-4 mb-4">
+        <h3 id="titulo-legal" class="font-heading font-extrabold text-xl text-[#0B3D63]">Aviso Legal y Condiciones</h3>
+        <button type="button" data-modal-close class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold flex items-center justify-center cursor-pointer" aria-label="Cerrar ventana">✕</button>
+      </div>
+      <div class="space-y-3 text-sm text-slate-600 leading-relaxed">
+        <p><strong>Capacidad para contratar:</strong> Los servicios técnicos y cotizaciones de Multiservicios J&amp;M están dirigidos exclusivamente a personas mayores de edad o deben coordinarse bajo supervisión y autorización adulta, conforme a las normas de protección al consumidor de la República de Panamá.</p>
+        <p><strong>Precios y cotizaciones:</strong> Los importes marcados con “Desde” son precios base de referencia. El costo definitivo depende de la capacidad del equipo, materiales, accesibilidad y diagnóstico técnico, y siempre se informa para aprobación previa del cliente antes de ejecutar trabajos adicionales.</p>
+        <p><strong>Equipos y garantías:</strong> La venta de equipos nuevos o usados está sujeta a disponibilidad e incluye información clara sobre su estado y condiciones de garantía antes de la compra.</p>
+      </div>
+      <div class="mt-6 text-right">
+        <button type="button" data-modal-close class="px-5 py-2.5 rounded-xl bg-[#0B3D63] hover:bg-[#155F8D] text-white font-semibold text-sm cursor-pointer">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Punto de contacto WhatsApp #3: Botón flotante discreto en esquina inferior derecha con foto1.jpg -->
+  <a href="https://wa.me/50762512035?text=Hola%2C%20Multiservicios%20J%26M.%20Quisiera%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer"
+     aria-label="Contactar a Multiservicios J&M por WhatsApp"
+     class="fixed bottom-5 right-5 z-50 group flex items-center gap-2.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-heading font-bold text-xs sm:text-sm pl-1.5 pr-4 py-1.5 rounded-full shadow-xl shadow-emerald-600/30 border-2 border-white transition-transform hover:scale-105">
+    <span class="relative shrink-0">
+      <img src="foto1.jpg" alt="Atención directa WhatsApp Multiservicios J&M" class="w-11 h-11 rounded-full object-cover border border-white">
+      <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-emerald-400 ring-2 ring-white"></span>
+    </span>
+    <span class="flex items-center gap-1.5">
+      <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2a9.85 9.85 0 0 0-8.5 14.83L2.2 22l5.3-1.39A9.9 9.9 0 1 0 12.04 2zm0 17.98a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.15.83.84-3.07-.2-.32A8.08 8.08 0 1 1 12.04 20zm4.44-6.05c-.24-.12-1.43-.7-1.65-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.7 2.6 4.12 3.64.58.25 1.03.4 1.38.51.58.18 1.1.16 1.52.1.46-.07 1.43-.58 1.63-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28z"/></svg>
+      <span>WhatsApp</span>
+    </span>
+  </a>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    if (window.AOS) {
+      AOS.init({ duration: 800, once: true, offset: 50 });
+    }
+
+    // Acordeón de preguntas frecuentes
+    document.querySelectorAll('.faq-btn').forEach((button) => {
+      button.addEventListener('click', () => {
+        const item = button.parentElement;
+        const content = item.querySelector('.faq-content');
+        const icon = button.querySelector('.faq-icon');
+        const isOpen = !content.classList.contains('hidden');
+
+        document.querySelectorAll('.faq-content').forEach((panel) => panel.classList.add('hidden'));
+        document.querySelectorAll('.faq-icon').forEach((symbol) => symbol.textContent = '+');
+
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          icon.textContent = '−';
+        }
+      });
+    });
+
+    // Ventanas emergentes (Modales legales)
+    document.querySelectorAll('[data-modal-target]').forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const modal = document.getElementById(trigger.getAttribute('data-modal-target'));
+        if (modal) {
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+        }
+      });
+    });
+
+    document.querySelectorAll('[data-modal-close]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const modal = btn.closest('[role="dialog"]');
+        if (modal) {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        }
+      });
+    });
+
+    document.querySelectorAll('[role="dialog"]').forEach((modal) => {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
